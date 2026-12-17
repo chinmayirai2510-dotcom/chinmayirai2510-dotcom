@@ -1,0 +1,8 @@
+README.md                 GitHub-compatible profile README (replace username placeholder first)
+assets/profile-banner.gif Animated profile banner used by README.md
+config/profile.js         Verified profile details and GitHub username setting
+website/index.html        Portfolio preview
+website/styles.css        Responsive design and animation styling
+website/js/app.js         Three.js scene, GSAP motion, public GitHub data loading
+SETUP.md                  Setup and preview instructions
+DESIGN_NOTES.md           Visual and content rationale
