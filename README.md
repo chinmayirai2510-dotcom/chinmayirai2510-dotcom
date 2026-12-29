@@ -26,19 +26,15 @@ The learning areas below reflect publicly listed courses. The language chart is 
 
 ### GitHub activity
 
-> **Setup needed:** Replace `YOUR_GITHUB_USERNAME` in the image URLs below with your exact GitHub username. Your username was not verifiable from the public profile search, so no account stats or language totals have been guessed.
+
+
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=121716&title_color=b5c9b7&text_color=f2efe7&icon_color=d18a69&include_all_commits=true" alt="GitHub profile statistics" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=121716&title_color=b5c9b7&text_color=f2efe7&langs_count=8" alt="Languages detected in public repositories" height="165" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=chinmayirai2510-dotcom&bg_color=121716&color=f2efe7&line=b5c9b7&point=d18a69&area=true&hide_border=true" alt="Recent GitHub activity graph" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=121716&color=f2efe7&line=b5c9b7&point=d18a69&area=true&hide_border=true" alt="Recent GitHub activity graph" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/b5c9b7/YOUR_GITHUB_USERNAME" alt="GitHub contribution calendar" width="100%" />
+  <img src="https://ghchart.rshah.org/b5c9b7/chinmayirai2510-dotcom" alt="GitHub contribution calendar" width="100%" />
 </p>
 
 ---
