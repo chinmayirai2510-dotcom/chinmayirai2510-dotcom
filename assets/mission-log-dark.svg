@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="880" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">Mission Log Terminal</title>
+  <desc id="desc">Animated terminal window displaying about me lines one by one, 0.6 seconds apart.</desc>
+  <defs>
+    <linearGradient id="border-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono {
+      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      font-size: 14px;
+    }
+    .header-title {
+      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      font-size: 12px;
+      fill: #94A3B8;
+      letter-spacing: 1px;
+    }
+    .line {
+      opacity: 0;
+      animation: fadeLine 0.45s ease-out forwards;
+    }
+    .l1 { animation-delay: 0.2s; }
+    .l2 { animation-delay: 0.8s; }
+    .l3 { animation-delay: 1.4s; }
+    .l4 { animation-delay: 2.0s; }
+    .l5 { animation-delay: 2.6s; }
+    .l6 { animation-delay: 3.2s; }
+    .l7 { animation-delay: 3.8s; }
+    .cursor {
+      animation: blink 1.1s step-end infinite;
+      animation-delay: 4.2s;
+    }
+
+    @keyframes fadeLine {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .line { opacity: 1 !important; transform: none !important; animation: none !important; }
+      .cursor { animation: none !important; opacity: 1 !important; }
+    }
+  </style>
+
+  <!-- Terminal Frame -->
+  <rect x="2" y="2" width="876" height="296" rx="14" fill="#0B1026" stroke="url(#border-grad)" stroke-width="2"/>
+  <rect x="3" y="3" width="874" height="36" rx="12" fill="#11183A"/>
+  <rect x="3" y="27" width="874" height="12" fill="#11183A"/>
+  <line x1="2" y1="39" x2="878" y2="39" stroke="#8B5CF6" stroke-opacity="0.35"/>
+
+  <!-- Window Dots -->
+  <circle cx="26" cy="21" r="6" fill="#F472B6"/>
+  <circle cx="46" cy="21" r="6" fill="#8B5CF6"/>
+  <circle cx="66" cy="21" r="6" fill="#34D399"/>
+  <text x="440" y="25" text-anchor="middle" class="header-title">mission-log.sh — chinmayirai2510-dotcom</text>
+
+  <!-- Log Lines (0.6s apart) -->
+  <g class="mono" transform="translate(28, 72)">
+    <g class="line l1">
+      <text x="0" y="0" fill="#34D399">$</text>
+      <text x="18" y="0" fill="#22D3EE">whoami</text>
+    </g>
+
+    <g class="line l2" transform="translate(0, 28)">
+      <text x="0" y="0" fill="#8B5CF6">&gt;</text>
+      <text x="18" y="0" fill="#E6EDF3">Chinmayi Rai S — B.Tech Student at NITK</text>
+    </g>
+
+    <g class="line l3" transform="translate(0, 56)">
+      <text x="0" y="0" fill="#8B5CF6">&gt;</text>
+      <text x="18" y="0" fill="#E6EDF3">Interested in software engineering and web development.</text>
+    </g>
+
+    <g class="line l4" transform="translate(0, 84)">
+      <text x="0" y="0" fill="#8B5CF6">&gt;</text>
+      <text x="18" y="0" fill="#E6EDF3">I like learning by building, testing ideas, and improving the details.</text>
+    </g>
+
+    <g class="line l5" transform="translate(0, 118)">
+      <text x="0" y="0" fill="#34D399">$</text>
+      <text x="18" y="0" fill="#22D3EE">cat</text>
+      <text x="52" y="0" fill="#E6EDF3">learning.log</text>
+    </g>
+
+    <g class="line l6" transform="translate(0, 146)">
+      <text x="0" y="0" fill="#F472B6">*</text>
+      <text x="18" y="0" fill="#E6EDF3">Exploring: Python, web dev, software fundamentals &amp; practical AI tools</text>
+    </g>
+
+    <g class="line l7" transform="translate(0, 180)">
+      <text x="0" y="0" fill="#34D399">$</text>
+      <text x="18" y="0" fill="#22D3EE">status</text>
+      <text x="78" y="0" fill="#34D399">[READY FOR MISSION]</text>
+      <rect class="cursor" x="248" y="-12" width="8" height="15" fill="#22D3EE"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="1200" height="130" role="img" aria-labelledby="title desc">
+  <title id="title">End of Transmission Footer (Light)</title>
+  <desc id="desc">Gently moving violet to cyan to pink gradient wave with End of transmission text.</desc>
+  <defs>
+    <linearGradient id="wave-grad-1-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6D28D9" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#0E7490" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#BE185D" stop-opacity="0.62"/>
+    </linearGradient>
+    <linearGradient id="wave-grad-2-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0E7490" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#6D28D9" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#BE185D" stop-opacity="0.28"/>
+    </linearGradient>
+    <clipPath id="footer-clip-l">
+      <rect x="0" y="0" width="1200" height="130" rx="14"/>
+    </clipPath>
+  </defs>
+  <style>
+    .wave-a { animation: slideA 10s ease-in-out infinite alternate; }
+    .wave-b { animation: slideB 12s ease-in-out infinite alternate; }
+    .end-text {
+      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 5px;
+      fill: #1E293B;
+      text-anchor: middle;
+    }
+    @keyframes slideA {
+      0% { transform: translateX(-28px); }
+      100% { transform: translateX(28px); }
+    }
+    @keyframes slideB {
+      0% { transform: translateX(28px); }
+      100% { transform: translateX(-28px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .wave-a, .wave-b { animation: none !important; }
+    }
+  </style>
+  <g clip-path="url(#footer-clip-l)">
+    <rect x="0" y="0" width="1200" height="130" fill="#F8FAFC"/>
+    <rect x="0.5" y="0.5" width="1199" height="129" rx="14" fill="none" stroke="#CBD5E1"/>
+    <path class="wave-b" d="M-80,68 C180,22 390,104 640,56 C890,10 1060,96 1280,52 L1280,140 L-80,140 Z" fill="url(#wave-grad-2-l)"/>
+    <path class="wave-a" d="M-80,82 C200,118 420,40 660,86 C900,126 1080,46 1280,80 L1280,140 L-80,140 Z" fill="url(#wave-grad-1-l)"/>
+    <text x="600" y="54" class="end-text">END OF TRANSMISSION</text>
+  </g>
+</svg>
