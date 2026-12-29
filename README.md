@@ -109,18 +109,7 @@
 <!-- 6. STATS — GITHUB STATS, TOP LANGUAGES & STREAK -->
 <!-- Fallbacks: self-host github-readme-stats or use github-profile-summary-cards / metrics Action if public Vercel instances rate-limit. -->
 <h2 align="center">✦ Telemetry &amp; Stats</h2>
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=chinmayirai2510-dotcom&show_icons=true&hide_border=false&bg_color=0B1026&title_color=8B5CF6&text_color=E6EDF3&icon_color=22D3EE&border_color=8B5CF6&border_radius=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=chinmayirai2510-dotcom&show_icons=true&hide_border=false&bg_color=F8FAFC&title_color=6D28D9&text_color=1E293B&icon_color=0E7490&border_color=6D28D9&border_radius=12" />
-    <img src="https://github-readme-stats.vercel.app/api?username=chinmayirai2510-dotcom&show_icons=true&bg_color=0B1026&title_color=8B5CF6&text_color=E6EDF3&icon_color=22D3EE&border_color=8B5CF6&border_radius=12" alt="chinmayirai2510-dotcom's GitHub stats" height="170" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=chinmayirai2510-dotcom&layout=compact&bg_color=0B1026&title_color=8B5CF6&text_color=E6EDF3&border_color=22D3EE&border_radius=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=chinmayirai2510-dotcom&layout=compact&bg_color=F8FAFC&title_color=6D28D9&text_color=1E293B&border_color=0E7490&border_radius=12" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chinmayirai2510-dotcom&layout=compact&bg_color=0B1026&title_color=8B5CF6&text_color=E6EDF3&border_color=22D3EE&border_radius=12" alt="chinmayirai2510-dotcom's top languages" height="170" />
-  </picture>
-</p>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=chinmayirai2510-dotcom&background=0B1026&border=8B5CF6&stroke=8B5CF6&ring=22D3EE&fire=F472B6&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=22D3EE&sideLabels=8B5CF6&dates=94A3B8&border_radius=12" />
