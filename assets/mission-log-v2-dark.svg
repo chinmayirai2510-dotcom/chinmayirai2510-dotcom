@@ -62,44 +62,44 @@
   <circle cx="66" cy="21" r="6" fill="#34D399"/>
   <text x="440" y="25" text-anchor="middle" class="header-title">telemetry-log.sh — chinmayirai2510-dotcom</text>
 
-  <!-- Log Lines (0.6s apart, fixed y coordinates to prevent CSS transform overlap) -->
-  <g class="mono" transform="translate(28, 76)">
+  <!-- Log Lines (explicit y positions, zero CSS transform conflict) -->
+  <g class="mono">
     <g class="line l1">
-      <text x="0" y="0" fill="#34D399">$</text>
-      <text x="18" y="0" fill="#22D3EE">whoami</text>
+      <text x="28" y="76" fill="#34D399">$</text>
+      <text x="46" y="76" fill="#22D3EE">whoami</text>
     </g>
 
     <g class="line l2">
-      <text x="0" y="30" fill="#8B5CF6">&gt;</text>
-      <text x="18" y="30" fill="#E6EDF3">Chinmayi Rai S — B.Tech Student at NITK</text>
+      <text x="28" y="106" fill="#8B5CF6">&gt;</text>
+      <text x="46" y="106" fill="#E6EDF3">Chinmayi Rai S — B.Tech Student at NITK</text>
     </g>
 
     <g class="line l3">
-      <text x="0" y="60" fill="#8B5CF6">&gt;</text>
-      <text x="18" y="60" fill="#E6EDF3">Exploring mechanical systems, robotics, and automation.</text>
+      <text x="28" y="136" fill="#8B5CF6">&gt;</text>
+      <text x="46" y="136" fill="#E6EDF3">Exploring mechanical systems, robotics, and automation.</text>
     </g>
 
     <g class="line l4">
-      <text x="0" y="90" fill="#8B5CF6">&gt;</text>
-      <text x="18" y="90" fill="#E6EDF3">Bridging engineering fundamentals with practical code &amp; AI tools.</text>
+      <text x="28" y="166" fill="#8B5CF6">&gt;</text>
+      <text x="46" y="166" fill="#E6EDF3">Learnt CAD &amp; Fusion 360 for mechanical design and prototyping.</text>
     </g>
 
     <g class="line l5">
-      <text x="0" y="128" fill="#34D399">$</text>
-      <text x="18" y="128" fill="#22D3EE">cat</text>
-      <text x="52" y="128" fill="#E6EDF3">focus.log</text>
+      <text x="28" y="204" fill="#34D399">$</text>
+      <text x="46" y="204" fill="#22D3EE">cat</text>
+      <text x="80" y="204" fill="#E6EDF3">focus.log</text>
     </g>
 
     <g class="line l6">
-      <text x="0" y="158" fill="#F472B6">*</text>
-      <text x="18" y="158" fill="#E6EDF3">Interests: Robotics, mechanical design, automation &amp; smart systems</text>
+      <text x="28" y="234" fill="#F472B6">*</text>
+      <text x="46" y="234" fill="#E6EDF3">Interests: CAD, Fusion 360, robotics, automation &amp; practical AI tools</text>
     </g>
 
     <g class="line l7">
-      <text x="0" y="196" fill="#34D399">$</text>
-      <text x="18" y="196" fill="#22D3EE">status</text>
-      <text x="78" y="196" fill="#34D399">[SYSTEMS NOMINAL]</text>
-      <rect class="cursor" x="234" y="184" width="8" height="15" fill="#22D3EE"/>
+      <text x="28" y="270" fill="#34D399">$</text>
+      <text x="46" y="270" fill="#22D3EE">status</text>
+      <text x="106" y="270" fill="#34D399">[SYSTEMS NOMINAL]</text>
+      <rect class="cursor" x="262" y="258" width="8" height="15" fill="#22D3EE"/>
     </g>
   </g>
 </svg>

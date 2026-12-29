@@ -28,14 +28,15 @@
 <h2 align="center">✦ Mission Log</h2>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/mission-log-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/mission-log-light.svg" />
-    <img src="./assets/mission-log-dark.svg" alt="Mission log terminal introducing Chinmayi Rai S" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/mission-log-v2-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/mission-log-v2-light.svg" />
+    <img src="./assets/mission-log-v2-dark.svg" alt="Mission log terminal introducing Chinmayi Rai S" width="100%" />
   </picture>
 </p>
 
 <p align="center">
   <sub>
+    <strong>Design Tools:</strong> CAD &amp; Fusion 360 &nbsp;•&nbsp;
     <strong>Experience:</strong> Web-development internship with InAmigos Foundation &nbsp;•&nbsp;
     <strong>Certificates:</strong> NPTEL (DSA using Python), Google AI Essentials, Google Prompting Essentials
   </sub>
@@ -47,9 +48,9 @@
 <h2 align="center">✦ Orbital Systems Stack</h2>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/solar-system-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/solar-system-light.svg" />
-    <img src="./assets/solar-system-dark.svg" alt="Animated solar system of skills orbiting Chinmayi" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/solar-system-v2-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/solar-system-v2-light.svg" />
+    <img src="./assets/solar-system-v2-dark.svg" alt="Animated solar system of skills orbiting Chinmayi" width="100%" />
   </picture>
 </p>
 

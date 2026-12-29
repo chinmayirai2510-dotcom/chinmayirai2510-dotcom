@@ -60,43 +60,43 @@
   <circle cx="66" cy="21" r="6" fill="#059669"/>
   <text x="440" y="25" text-anchor="middle" class="header-title">telemetry-log.sh — chinmayirai2510-dotcom</text>
 
-  <g class="mono" transform="translate(28, 76)">
+  <g class="mono">
     <g class="line l1">
-      <text x="0" y="0" fill="#059669">$</text>
-      <text x="18" y="0" fill="#0E7490">whoami</text>
+      <text x="28" y="76" fill="#059669">$</text>
+      <text x="46" y="76" fill="#0E7490">whoami</text>
     </g>
 
     <g class="line l2">
-      <text x="0" y="30" fill="#6D28D9">&gt;</text>
-      <text x="18" y="30" fill="#1E293B">Chinmayi Rai S — B.Tech Student at NITK</text>
+      <text x="28" y="106" fill="#6D28D9">&gt;</text>
+      <text x="46" y="106" fill="#1E293B">Chinmayi Rai S — B.Tech Student at NITK</text>
     </g>
 
     <g class="line l3">
-      <text x="0" y="60" fill="#6D28D9">&gt;</text>
-      <text x="18" y="60" fill="#1E293B">Exploring mechanical systems, robotics, and automation.</text>
+      <text x="28" y="136" fill="#6D28D9">&gt;</text>
+      <text x="46" y="136" fill="#1E293B">Exploring mechanical systems, robotics, and automation.</text>
     </g>
 
     <g class="line l4">
-      <text x="0" y="90" fill="#6D28D9">&gt;</text>
-      <text x="18" y="90" fill="#1E293B">Bridging engineering fundamentals with practical code &amp; AI tools.</text>
+      <text x="28" y="166" fill="#6D28D9">&gt;</text>
+      <text x="46" y="166" fill="#1E293B">Learnt CAD &amp; Fusion 360 for mechanical design and prototyping.</text>
     </g>
 
     <g class="line l5">
-      <text x="0" y="128" fill="#059669">$</text>
-      <text x="18" y="128" fill="#0E7490">cat</text>
-      <text x="52" y="128" fill="#1E293B">focus.log</text>
+      <text x="28" y="204" fill="#059669">$</text>
+      <text x="46" y="204" fill="#0E7490">cat</text>
+      <text x="80" y="204" fill="#1E293B">focus.log</text>
     </g>
 
     <g class="line l6">
-      <text x="0" y="158" fill="#BE185D">*</text>
-      <text x="18" y="158" fill="#1E293B">Interests: Robotics, mechanical design, automation &amp; smart systems</text>
+      <text x="28" y="234" fill="#BE185D">*</text>
+      <text x="46" y="234" fill="#1E293B">Interests: CAD, Fusion 360, robotics, automation &amp; practical AI tools</text>
     </g>
 
     <g class="line l7">
-      <text x="0" y="196" fill="#059669">$</text>
-      <text x="18" y="196" fill="#0E7490">status</text>
-      <text x="78" y="196" fill="#059669">[SYSTEMS NOMINAL]</text>
-      <rect class="cursor" x="234" y="184" width="8" height="15" fill="#0E7490"/>
+      <text x="28" y="270" fill="#059669">$</text>
+      <text x="46" y="270" fill="#0E7490">status</text>
+      <text x="106" y="270" fill="#059669">[SYSTEMS NOMINAL]</text>
+      <rect class="cursor" x="262" y="258" width="8" height="15" fill="#0E7490"/>
     </g>
   </g>
 </svg>
