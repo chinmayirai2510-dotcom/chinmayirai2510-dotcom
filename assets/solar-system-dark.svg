@@ -116,8 +116,8 @@
     <g class="orbit-1">
       <g class="counter-1">
         <circle cx="518" cy="260" r="10" fill="#22D3EE"/>
-        <rect class="pill-bg" x="480" y="274" width="76" height="19" rx="9"/>
-        <text x="518" y="287" class="label">Python</text>
+        <rect class="pill-bg" x="478" y="274" width="80" height="19" rx="9"/>
+        <text x="518" y="287" class="label">Robotics</text>
       </g>
     </g>
 
@@ -125,8 +125,8 @@
     <g class="orbit-2">
       <g class="counter-2">
         <circle cx="325" cy="260" r="11" fill="#8B5CF6"/>
-        <rect class="pill-bg" x="281" y="275" width="88" height="19" rx="9"/>
-        <text x="325" y="288" class="label">TypeScript</text>
+        <rect class="pill-bg" x="278" y="275" width="94" height="19" rx="9"/>
+        <text x="325" y="288" class="label">Mechanical</text>
       </g>
     </g>
 
@@ -134,8 +134,8 @@
     <g class="orbit-3">
       <g class="counter-3">
         <circle cx="440" cy="108" r="9.5" fill="#F472B6"/>
-        <rect class="pill-bg" x="396" y="75" width="88" height="19" rx="9"/>
-        <text x="440" y="88" class="label">JavaScript</text>
+        <rect class="pill-bg" x="402" y="75" width="76" height="19" rx="9"/>
+        <text x="440" y="88" class="label">Python</text>
       </g>
     </g>
 
@@ -143,8 +143,8 @@
     <g class="orbit-4">
       <g class="counter-4">
         <circle cx="622" cy="260" r="12" fill="#34D399"/>
-        <rect class="pill-bg" x="584" y="276" width="76" height="19" rx="9"/>
-        <text x="622" y="289" class="label">HTML</text>
+        <rect class="pill-bg" x="575" y="276" width="94" height="19" rx="9"/>
+        <text x="622" y="289" class="label">Automation</text>
       </g>
     </g>
 
@@ -152,8 +152,8 @@
     <g class="orbit-5">
       <g class="counter-5">
         <circle cx="440" cy="468" r="10.5" fill="#22D3EE"/>
-        <rect class="pill-bg" x="402" y="482" width="76" height="19" rx="9"/>
-        <text x="440" y="495" class="label">CSS</text>
+        <rect class="pill-bg" x="396" y="482" width="88" height="19" rx="9"/>
+        <text x="440" y="495" class="label">TypeScript</text>
       </g>
     </g>
 
@@ -167,6 +167,6 @@
     </g>
 
     <!-- Corner Caption -->
-    <text x="26" y="34" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" fill="#22D3EE" letter-spacing="2">ORBITAL TECH STACK // 16s–39s</text>
+    <text x="26" y="34" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" fill="#22D3EE" letter-spacing="2">ORBITAL SYSTEMS STACK // 16s–39s</text>
   </g>
 </svg>

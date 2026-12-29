@@ -16,9 +16,9 @@
 <!-- Fallback: if readme-typing-svg is unreachable, replace with a plain monospace heading or static SVG. -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=2000&color=22D3EE&center=true&vCenter=true&width=720&lines=B.Tech+Student+at+NITK;Software+Engineering;Web+Development;Building+Practical+AI+Tools" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=2000&color=0E7490&center=true&vCenter=true&width=720&lines=B.Tech+Student+at+NITK;Software+Engineering;Web+Development;Building+Practical+AI+Tools" />
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=2000&color=22D3EE&center=true&vCenter=true&width=720&lines=B.Tech+Student+at+NITK;Software+Engineering;Web+Development;Building+Practical+AI+Tools" alt="Animated roles: B.Tech Student at NITK, Software Engineering, Web Development, Building Practical AI Tools" width="720" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=2000&color=22D3EE&center=true&vCenter=true&width=720&lines=B.Tech+Student+at+NITK;Mechanical+Engineering;Robotics+%26+Automation;Hardware+%26+AI+Builder" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=2000&color=0E7490&center=true&vCenter=true&width=720&lines=B.Tech+Student+at+NITK;Mechanical+Engineering;Robotics+%26+Automation;Hardware+%26+AI+Builder" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=2000&color=22D3EE&center=true&vCenter=true&width=720&lines=B.Tech+Student+at+NITK;Mechanical+Engineering;Robotics+%26+Automation;Hardware+%26+AI+Builder" alt="Animated roles: B.Tech Student at NITK, Mechanical Engineering, Robotics and Automation, Hardware and AI Builder" width="720" />
   </picture>
 </p>
 
@@ -44,7 +44,7 @@
 <br />
 
 <!-- 4. TECH STACK — SOLAR SYSTEM -->
-<h2 align="center">✦ Orbital Tech Stack</h2>
+<h2 align="center">✦ Orbital Systems Stack</h2>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/solar-system-dark.svg" />
